@@ -1,0 +1,14 @@
+[package]
+name = "dl-governor"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT"
+description = "The fleet download governor's policy as a library: serial queue, smallest-first, sha256 hash-gate before DONE, waste ledger, attempts-per-day cap then STOP, courtesy rate cap."
+repository = "https://github.com/SuperInstance/dl-governor"
+keywords = ["download", "queue", "sha256", "governance", "rate-limit"]
+categories = ["network-programming"]
+
+[dependencies]
+sha2 = "0.10"
+ureq = { version = "2", default-features = false, features = ["rustls"] }
